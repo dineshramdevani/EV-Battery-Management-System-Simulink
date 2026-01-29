@@ -1,0 +1,7 @@
+# MATLAB/Simulink generated files
+slprj/
+*.slxc
+*.slx.r*
+*.autosave
+*.tmp
+*.slexec
